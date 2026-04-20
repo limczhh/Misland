@@ -1,0 +1,6 @@
+build/
+.agent/
+.gradle
+.idea/
+local.properties
+/app/build/
