@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Misland</string>
+    <string name="island_width">摘要态大岛宽度</string>
+    <string name="island_height">摘要态大岛高度</string>
+    <string name="island_settings">灵动岛视觉调节</string>
+    <string name="show_in_settings">在系统设置显示入口</string>
+    <string name="show_in_settings_summary">开启后将在系统设置“我的设备”上方显示 Misland 入口</string>
+</resources>
